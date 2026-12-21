@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>README Prototype</title>
+<style>body{margin:0;font-family:-apple-system,system-ui,sans-serif;background:#f3f2ef;color:#1f2328}
+nav{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 16px;background:#fff;border-bottom:1px solid #ddd}
+nav b{margin-right:8px}button{font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid #ccc;background:#fff;cursor:pointer}
+button.on{background:#1f2328;color:#fff;border-color:#1f2328}.sep{width:1px;height:22px;background:#ddd;margin:0 6px}
+iframe{display:block;width:100%;border:0;height:calc(100vh - 60px)}</style></head><body>
+<nav><b>Prototype</b><button data-c="bento--aurora-glow" class="on">#1 Bento × Aurora Glow</button><button data-c="bento--bauhaus-dusk" class="">#2 Bento × Bauhaus Dusk</button><button data-c="bento--mob-wife" class="">#3 Bento × Mob Wife</button><button data-c="bento--scrapbook-editorial" class="">#4 Bento × Scrapbook Editorial</button><button data-c="bento--scrapbook-y2k" class="">#5 Bento × Scrapbook Y2k</button><button data-c="showcase--aurora-glow" class="">#6 Showcase × Aurora Glow</button><button data-c="showcase--bauhaus-dusk" class="">#7 Showcase × Bauhaus Dusk</button><button data-c="showcase--mob-wife" class="">#8 Showcase × Mob Wife</button><button data-c="showcase--scrapbook-editorial" class="">#9 Showcase × Scrapbook Editorial</button><button data-c="showcase--scrapbook-y2k" class="">#10 Showcase × Scrapbook Y2k</button><span class="sep"></span>
+<button data-m="light" class="on">Light</button><button data-m="dark">Dark</button></nav>
+<iframe id="f" src="bento--aurora-glow--light.html"></iframe>
+<script>let c="bento--aurora-glow",m='light';const f=document.getElementById('f');
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.c){c=b.dataset.c;document.querySelectorAll('[data-c]').forEach(x=>x.classList.toggle('on',x===b))}else{m=b.dataset.m;document.querySelectorAll('[data-m]').forEach(x=>x.classList.toggle('on',x===b))}f.src=c+'--'+m+'.html'});</script></body></html>

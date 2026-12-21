@@ -1,0 +1,40 @@
+# Everything about you lives here. Templates only change how it looks.
+name: Yuliia Maryniak
+handle: yuliiahq
+role: Marketing Engineer
+location: Berlin
+tagline: I run marketing as an engineering discipline.
+subline: Instead of doing everything by hand, I build the automations, dashboards and AI workflows that let a program scale without adding headcount. My deepest expertise is in creator and influencer marketing.
+focus: [Creator programs, Automation, AI systems]
+status: open to talks on the creator economy
+
+about:
+  - Six years in influencer, creator & partnerships marketing - intern, team lead, now marketing engineer. I did the work by hand first, which is exactly why I know what's worth automating.
+  - "At [Kittl](https://www.kittl.com) I turned our creator program into a system - the CRM and the workflows that run it, an inbox engine that drafts every reply, a rate engine that prices each creator, a weekly dashboard that shows what's working, and much more behind the scenes."
+  - I run an AI skills library - versioned agents and skills that reach the whole team automatically, so nobody's stuck copy-pasting prompts.
+  - "On the side, I co-run **Fluencrs** with [Hakon](https://github.com/hakon-junge) - we help influencer marketing teams swap manual work for AI systems. **[See all 7 systems →](https://www.fluencrs.com/how-we-work#overview)**"
+
+metrics:
+  - { value: "6+ yrs", label: "creator & partnerships marketing" }
+  - { value: "7+", label: "creator-program systems built" }
+  - { value: "Intern → Engineer", label: "career path" }
+
+projects:
+  - { title: CRM & inbox automations, kind: Fluencrs system, url: "https://www.fluencrs.com/how-we-work#crm", text: "Every creator reply drafted in your voice, and contact, deal, post and boost kept in sync on their own.", tags: [CRM, Outreach, Workflows] }
+  - { title: Weekly performance dashboard, kind: Web app, text: "Creator performance every week, in a view leadership actually reads.", tags: [Reporting, Dashboards, Forecasting] }
+  - { title: Creator onboarding, kind: Automation, url: "https://www.fluencrs.com/how-we-work#onboarding", text: "Self-serve onboarding so new creators get started without a call.", tags: [20+ min saved per creator, Self-serve, Secure] }
+  - { title: AI skills library, kind: Team tooling, text: "Versioned agents and skills, distributed to the whole team automatically.", tags: [AI, Claude Code, Collaborative] }
+
+tools:
+  Data & Analytics: [BigQuery, SQL, Metabase, GA4]
+  CRM · Ops · Automation: [HubSpot, Make.com, Notion, Linear]
+  Build & AI: [Claude Code, Cloudflare Workers, GitHub, Lovable]
+
+links:
+  - { label: Interactive CV, url: "https://yuliia-cv.vercel.app" }
+  - { label: LinkedIn, url: "https://www.linkedin.com/in/yuliiamaryniak/" }
+  - { label: Substack, url: "https://yuliiahq.substack.com/" }
+  - { label: Fluencrs, url: "https://www.fluencrs.com" }
+
+writing:
+  - { title: "From Influencer Marketing Manager to Influencer Marketing Engineer", url: "https://yuliiahq.substack.com/p/from-influencer-marketing-manager" }

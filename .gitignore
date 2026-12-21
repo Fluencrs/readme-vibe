@@ -1,0 +1,12 @@
+node_modules/
+out/
+.DS_Store
+.env
+.env.*
+.claude/launch.json
+
+# Third-party images (Pinterest, other people's GitHub profiles): kept on this Mac only, never public.
+# Backup: the archived private repo Fluencrs/readme-vibe-dev. Replace them with images we own to publish Mob Wife.
+readme-kit/references/
+readme-kit/assets/mob-wife/
+readme-kit/snapshots/*mob-wife*
