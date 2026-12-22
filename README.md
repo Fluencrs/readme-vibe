@@ -16,4 +16,6 @@ The templates and a gallery to pick your favourite are on their way. Watch or st
 
 ---
 
+[MIT licence](LICENSE).
+
 Made by [Fluencrs](https://www.fluencrs.com) - we help influencer marketing teams run their programs with AI systems.
