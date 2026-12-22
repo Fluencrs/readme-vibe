@@ -1,5 +1,5 @@
 // node build.mjs [layout] [theme]  → out/<layout>--<theme>/README.md (+ light/dark SVGs)
-import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { renderBlock } from 'readme-aura/dist/renderer.js';
 import { loadDefaultFonts } from 'readme-aura/dist/fonts.js';
@@ -24,6 +24,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').repl
 
 for (const L of Object.values(layouts)) for (const T of Object.values(themes)) {
   if ((onlyL && onlyL !== L.id) || (onlyT && onlyT !== T.id)) continue;
+  if (T.needs && !onlyT && !existsSync(T.needs)) { console.log(`skipped ${L.id}--${T.id}: ${T.needs} is not in this copy`); continue; }
   const dir = `out/${L.id}--${T.id}`;
   rmSync(dir, { recursive: true, force: true }); mkdirSync(`${dir}/src`, { recursive: true });
   const paths = {}; let parts;

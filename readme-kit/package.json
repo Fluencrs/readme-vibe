@@ -18,8 +18,8 @@
     "@fontsource/nothing-you-could-do": "^5.3.0",
     "@fontsource/playfair-display": "^5.3.0",
     "@fontsource/special-elite": "^5.2.8",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.3",
     "readme-aura": "^1.0.20",
-    "sharp": "^0.33.5"
+    "sharp": "^0.35.6"
   }
 }

@@ -13,7 +13,7 @@ const folder = (name, x0, y0, w, rot) => `<g transform="rotate(${rot} ${Math.rou
 const fade = (id, x0, w, h, color, dir = 1) => `<defs><linearGradient id="${id}f" x1="${dir > 0 ? 0 : 1}" y1="0" x2="${dir > 0 ? 1 : 0}" y2="0"><stop offset="0" stopColor="${color}" stopOpacity="1" /><stop offset="0.45" stopColor="${color}" stopOpacity="0" /></linearGradient></defs><rect x="${Math.round(x0)}" y="0" width="${Math.round(w)}" height="${h}" fill="url(#${id}f)" />`;
 
 export default {
-  id: 'mob-wife', label: 'Mob Wife',
+  id: 'mob-wife', needs: 'assets/mob-wife', label: 'Mob Wife',
   fonts: [
     { family: 'Playfair Display', pkg: '@fontsource/playfair-display', file: 'playfair-display-latin-700-normal.woff', weight: 700 },
     { family: 'Playfair Display', pkg: '@fontsource/playfair-display', file: 'playfair-display-latin-400-normal.woff', weight: 400 },
